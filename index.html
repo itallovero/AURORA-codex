@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070c0a">
+  <meta name="description" content="Aurora, empresa fictícia de inteligência artificial, robótica autônoma e engenharia espacial.">
+  <title>Aurora — O futuro está em órbita</title>
+  <link rel="icon" href="./assets/aurora.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/aurora-terra.webp" as="image">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./assets/continentes.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body id="inicio">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="arrow-right" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="Aurora, início">
+        <img src="./assets/aurora.svg" width="53" height="38" alt="">
+        <span>AURORA</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu <span class="menu-lines" aria-hidden="true"></span></button>
+      <nav class="main-nav" id="menu" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a class="mobile-contact" href="#contato">Contato</a>
+      </nav>
+      <a class="button button-outline header-contact" href="#contato">Contato <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-scene" aria-hidden="true">
+        <img src="./assets/aurora-terra.webp" alt="" width="1774" height="887" fetchpriority="high">
+      </div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">O futuro está<br><em>em órbita.</em></h1>
+          <p>Inteligência artificial, robótica e sistemas orbitais para expandir o alcance humano.</p>
+          <a class="button button-accent" href="#produtos">Explorar produtos <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+        </div>
+        <div class="hero-footer">
+          <a class="scroll-link" href="#sobre"><svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg> Role para explorar</a>
+          <span class="hairline"></span>
+          <span class="image-caption">Aurora boreal · Órbita terrestre</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell about" id="sobre" aria-labelledby="about-title">
+      <div class="section-label">Sobre a Aurora</div>
+      <div class="about-grid">
+        <h2 id="about-title">Engenharia para<br>o desconhecido.</h2>
+        <p>Conectamos engenharia espacial, inteligência artificial e robótica para desenvolver sistemas que operam da Terra à Lua e além, expandindo as fronteiras da exploração, da pesquisa e da vida humana no espaço.</p>
+      </div>
+    </section>
+
+    <section class="shell products" id="produtos" aria-labelledby="products-title">
+      <div class="section-heading"><h2 id="products-title">Produtos</h2><span class="hairline"></span></div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="product-image"><img src="./assets/orbit.webp" alt="Satélite com painéis solares em órbita da Terra" width="724" height="724" loading="lazy"></div>
+          <div class="product-heading">
+            <h3>Aurora Orbit</h3>
+            <button class="product-action" type="button" aria-label="Detalhes do Aurora Orbit" data-product="orbit" hidden><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+          </div>
+          <p>Plataforma orbital modular para comunicações, observação da Terra e missões de pesquisa.</p>
+        </article>
+        <article class="product">
+          <div class="product-image"><img src="./assets/rover.webp" alt="Rover autônomo de quatro rodas sobre a superfície lunar" width="724" height="724" loading="lazy"></div>
+          <div class="product-heading">
+            <h3>Aurora Rover</h3>
+            <button class="product-action" type="button" aria-label="Detalhes do Aurora Rover" data-product="rover" hidden><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+          </div>
+          <p>Veículo autônomo para navegar em terrenos lunares, coletar amostras e apoiar a pesquisa em campo.</p>
+        </article>
+        <article class="product">
+          <div class="product-image"><img src="./assets/core.webp" alt="Chip preto da Aurora com bordas iluminadas em verde" width="724" height="724" loading="lazy"></div>
+          <div class="product-heading">
+            <h3>Aurora Core</h3>
+            <button class="product-action" type="button" aria-label="Detalhes do Aurora Core" data-product="core" hidden><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+          </div>
+          <p>Plataforma de IA embarcada para interpretar dados e controlar sistemas espaciais e robóticos em tempo real.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell technology" id="tecnologias" aria-labelledby="tech-title">
+      <div class="globe-frame" aria-hidden="true">
+        <span class="globe-corners"></span>
+        <canvas id="globe" width="600" height="395"></canvas>
+      </div>
+      <div class="technology-content">
+        <div class="section-label">Tecnologias</div>
+        <h2 id="tech-title">Da pesquisa à operação.</h2>
+        <div class="technology-list">
+          <details name="tecnologia">
+            <summary>Inteligência artificial <span class="plus" aria-hidden="true"></span></summary>
+            <p>Modelos embarcados interpretam sinais e imagens em campo, mesmo quando a conexão com a Terra é intermitente.</p>
+          </details>
+          <details name="tecnologia">
+            <summary>Robótica autônoma <span class="plus" aria-hidden="true"></span></summary>
+            <p>Sensores e visão computacional ajudam veículos a mapear terrenos, escolher rotas e desviar de obstáculos.</p>
+          </details>
+          <details name="tecnologia">
+            <summary>Sistemas orbitais <span class="plus" aria-hidden="true"></span></summary>
+            <p>Módulos de energia, comunicação e controle de atitude dão suporte a diferentes instrumentos em órbita baixa.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato" aria-labelledby="contact-title">
+      <div class="contact-scene" aria-hidden="true"></div>
+      <div class="shell contact-content">
+        <h2 id="contact-title">Qual é o seu próximo desafio?</h2>
+        <a class="button button-accent" href="mailto:contato@aurora.example?subject=Contato%20com%20a%20Aurora">
+          Entrar em contato <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg>
+        </a>
+        <p>Endereço demonstrativo. A Aurora é uma empresa fictícia.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#inicio" aria-label="Aurora, voltar ao início">
+        <img src="./assets/aurora.svg" width="43" height="31" alt="">
+        <span>AURORA</span>
+      </a>
+      <nav aria-label="Navegação do rodapé">
+        <a href="#sobre">Sobre</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <p>Aurora © 2026 · Demonstração</p>
+    </div>
+  </footer>
+
+  <dialog class="product-dialog" aria-labelledby="dialog-title">
+    <form method="dialog">
+      <button class="dialog-close" aria-label="Fechar detalhes"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </form>
+    <img class="dialog-image" alt="">
+    <div class="dialog-copy">
+      <h2 id="dialog-title"></h2>
+      <p></p>
+    </div>
+  </dialog>
+</body>
+</html>
