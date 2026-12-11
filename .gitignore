@@ -1,0 +1,26 @@
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Credenciais locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependências, saídas e arquivos temporários
+node_modules/
+.venv/
+__pycache__/
+dist/
+_site/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.tmp
+*.zip
