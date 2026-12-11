@@ -31,6 +31,8 @@ jobs:
 
   deploy:
     needs: package
+    outputs:
+      page-url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -42,3 +44,24 @@ jobs:
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Instalar Playwright
+        run: python3 -m pip install --disable-pip-version-check playwright==1.62.0
+      - name: Testar o endereço público em desktop e celular
+        env:
+          AURORA_PUBLIC_URL: ${{ needs.deploy.outputs.page-url }}
+        run: python3 tests/verificar_pages.py
+      - name: Guardar capturas da versão pública
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: capturas-aurora
+          path: capturas/

@@ -2,9 +2,7 @@
 
 Site de uma empresa fictícia de tecnologia espacial, com fotografia em grande escala, animação orbital em 3D e efeitos ligados à rolagem.
 
-**[🚀 Acessar o site](https://itallovero.github.io/codex-site/)**
-
-_Endereço previsto. A ativação do GitHub Pages está pendente._
+**[🚀 Acessar o site](https://itallovero.github.io/AURORA-codex/)**
 
 ![Captura real da página inicial da Aurora em desktop, com a Terra e uma aurora verde vistas da órbita.](docs/captura-aurora.webp)
 
@@ -33,8 +31,8 @@ O site usa **HTML**, **CSS**, **JavaScript** e **Canvas 2D**, com projeção de 
 Abra `index.html` no navegador. Para executar via HTTP, clone o repositório e use o servidor da biblioteca padrão do Python.
 
 ```sh
-git clone https://github.com/itallovero/codex-site.git
-cd codex-site
+git clone https://github.com/itallovero/AURORA-codex.git
+cd AURORA-codex
 python3 -m http.server 8000
 ```
 
@@ -42,23 +40,18 @@ Abra [http://localhost:8000](http://localhost:8000).
 
 ## GitHub Pages
 
-A publicação usa os arquivos estáticos da raiz do branch `main`. Os caminhos relativos de imagens, estilos e scripts funcionam no subdiretório `/codex-site/`. O arquivo `.nojekyll` permite servir os arquivos diretamente.
+O repositório usa **Settings → Pages → GitHub Actions**. A cada envio para `main`, o [workflow de publicação](.github/workflows/pages.yml) empacota os arquivos estáticos e os publica. Não há etapa de build. Os caminhos relativos funcionam no subdiretório `/AURORA-codex/`.
 
-1. Abra **Settings → Pages** no repositório.
-2. Em **Build and deployment**, selecione **Deploy from a branch**.
-3. Escolha **main** e **/ (root)**. Clique em **Save**.
-4. Após o deploy, confirme a URL em **Settings → Pages** e registre-a também em **About → Website**.
-
-A integração autorizada a enviar código retornou HTTP 403 ao configurar o Pages e editar o campo Website. Essas duas configurações exigem acesso de administração no GitHub.
+Após o deploy, o workflow abre o endereço público no Chromium em resoluções de desktop e celular. A verificação cobre as imagens, a paralaxe, a animação do globo e o botão de contato. As capturas ficam nos artefatos de cada execução. [Acompanhar as publicações](https://github.com/itallovero/AURORA-codex/actions/workflows/pages.yml)
 
 ## Registro do experimento
 
 A Aurora e seus produtos são fictícios. O projeto é uma demonstração criada em um experimento de IA com o **Codex**, da **OpenAI**, baseado no modelo **GPT-6**.
 
 - [Prompt original de criação](docs/PROMPT_ORIGINAL.md)
-- [Commit da versão original](https://github.com/itallovero/codex-site/commit/86ab70b)
+- [Commit da versão original](https://github.com/itallovero/AURORA-codex/commit/86ab70b)
 
-A preparação para hospedagem acrescentou `.nojekyll`, `.gitignore` e a documentação. A versão original já utilizava caminhos relativos.
+A preparação para hospedagem acrescentou `.nojekyll`, `.gitignore`, a documentação e o workflow de publicação. A versão original já utilizava caminhos relativos.
 
 ## Créditos
 
